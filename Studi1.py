@@ -1,5 +1,5 @@
 import numpy as np
-import skfuzzy as fuzzpip install numpy scikit-fuzzy
+import skfuzzy as fuzz
 from skfuzzy import control as ctrl
 
 # 1. Deklarasi Variabel (Semesta Pembicaraan)
